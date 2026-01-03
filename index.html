@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hobby Jar 🍯</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Twitter Card data -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="The Hobby Jar">
+    <meta name="twitter:description" content="Your daily dose of fun activities!">
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="main-icon" class="icon-container">🍯</div>
+        <h1>The Hobby Jar</h1>
+
+        <div id="result-card" class="card hidden">
+            <p id="hobby-display">...</p>
+        </div>
+
+        <button id="generate-btn" class="btn">
+            Get My Hobby!
+        </button>
+
+        <p id="come-back-msg" class="message hidden">
+            Come back tomorrow for a new surprise! 🌙
+        </p>
+
+        <div id="countdown-container" class="hidden">
+            <p>New hobby in:</p>
+            <div id="timer">
+                <span id="hours">00</span>h
+                <span id="minutes">00</span>m
+                <span id="seconds">00</span>s
+            </div>
+        </div>
+    </div>
+
+    <!-- Hobbies Data -->
+    <script src="hobbies.js"></script>
+    <!-- Main Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
