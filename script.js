@@ -76,7 +76,7 @@ function showStart() {
     resultCard.classList.add('hidden');
     comeBackMsg.classList.add('hidden');
     countdownContainer.classList.add('hidden');
-    mainIcon.innerText = '🍯';
+    mainIcon.innerText = '🎁';
 }
 
 function showHobby(hobby) {
