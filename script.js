@@ -160,7 +160,7 @@ function startCountdown() {
         const s = Math.floor((diff / 1000) % 60);
 
         if (elHours) {
-            elHours.parentElement.style.display = 'none';
+            // Hours are hidden by default in HTML for hourly mode
             elHours.innerText = "00";
         }
 
